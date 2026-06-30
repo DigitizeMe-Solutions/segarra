@@ -8,7 +8,6 @@ import {
   Mail,
   Globe,
   Camera,
-  Heart,
 } from "lucide-react";
 
 const footerLinks = {
@@ -96,7 +95,7 @@ export default function Footer() {
             <ul className="space-y-3">
               <li className="flex items-start gap-2 text-sm text-[#7D8C8A]">
                 <MapPin size={16} className="shrink-0 mt-0.5 text-[#A4C3B2]" />
-                <span>C/ de Manuel Bellido, 1, 12006 Castelló de la Plana, Castelló<br />12001 Castellón de la Plana</span>
+                <span>C/ de Manuel Bellido, 1<br />12006 Castelló de la Plana, Castelló</span>
               </li>
               <li>
                 <a
@@ -104,7 +103,7 @@ export default function Footer() {
                   className="flex items-center gap-2 text-sm text-[#7D8C8A] hover:text-[#A4C3B2] transition-colors"
                 >
                   <Phone size={16} className="shrink-0 text-[#A4C3B2]" />
-                  +34 600 123 456
+                  +34 623 51 27 43
                 </a>
               </li>
               <li>
@@ -138,16 +137,12 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* Bottom bar */}
+      {/* Bottom bar - copyright centered */}
       <div className="border-t border-[#FAF9F7]/10">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-6 text-center">
           <p className="text-sm text-[#7D8C8A]">
             © {new Date().getFullYear()} Segarra Podología y Fisioterapia. Todos
             los derechos reservados.
-          </p>
-          <p className="text-sm text-[#7D8C8A] flex items-center gap-1">
-            Hecho con <Heart size={14} className="text-[#C87E5A] fill-[#C87E5A]" /> en
-            Castellón
           </p>
         </div>
       </div>

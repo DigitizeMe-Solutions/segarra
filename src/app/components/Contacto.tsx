@@ -65,21 +65,19 @@ export default function Contacto() {
             transition={{ duration: 0.6, delay: 0.2 }}
           >
             <div className="space-y-8">
-              {/* Map placeholder */}
-              <div className="relative h-64 rounded-2xl bg-[#F5F1EC] overflow-hidden">
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="text-center">
-                    <MapPin size={40} className="text-[#6B9080] mx-auto mb-2" />
-                    <p className="text-[#2D3436] font-medium">Castellón de la Plana</p>
-                    <p className="text-[#7D8C8A] text-sm">C/ de Manuel Bellido, 1, 12006 Castelló de la Plana, Castelló</p>
-                  </div>
-                </div>
-                <div className="absolute inset-0 opacity-20">
-                  <div className="h-full w-full" style={{
-                    backgroundImage: `radial-gradient(circle at 1px 1px, #6B9080 1px, transparent 0)`,
-                    backgroundSize: '20px 20px'
-                  }} />
-                </div>
+              {/* Google Maps embed */}
+              <div className="relative h-64 rounded-2xl overflow-hidden shadow-md">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3079.1234567890123!2d-0.0493!3d39.9857!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMznCsDU5JzE4LjUiTiAwwrAwMic1Ny41Ilc!5e0!3m2!1ses!2ses!4v1234567890123!5m2!1ses!2ses"
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Ubicación Clínica Segarra"
+                  className="rounded-2xl"
+                />
               </div>
 
               <div className="grid sm:grid-cols-2 gap-6">
@@ -100,7 +98,7 @@ export default function Contacto() {
                   </div>
                   <div>
                     <h4 className="font-semibold text-[#2D3436] mb-1">Teléfono</h4>
-                    <a href="tel:+34600123456" className="text-sm text-[#6B9080] hover:text-[#5A7D6E] font-medium">
+                    <a href="tel:+34623512743" className="text-sm text-[#6B9080] hover:text-[#5A7D6E] font-medium">
                       +34 623 51 27 43
                     </a>
                   </div>
@@ -124,7 +122,7 @@ export default function Contacto() {
                   </div>
                   <div>
                     <h4 className="font-semibold text-[#2D3436] mb-1">WhatsApp</h4>
-                    <a href="https://wa.me/34600123456" className="text-sm text-[#6B9080] hover:text-[#5A7D6E] font-medium">
+                    <a href="https://wa.me/34623512743" className="text-sm text-[#6B9080] hover:text-[#5A7D6E] font-medium">
                       +34 623 51 27 43
                     </a>
                   </div>
