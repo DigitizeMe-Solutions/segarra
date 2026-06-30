@@ -96,7 +96,7 @@ export default function Footer() {
             <ul className="space-y-3">
               <li className="flex items-start gap-2 text-sm text-[#7D8C8A]">
                 <MapPin size={16} className="shrink-0 mt-0.5 text-[#A4C3B2]" />
-                <span>Calle Mayor, 123<br />12001 Castellón de la Plana</span>
+                <span>C/ de Manuel Bellido, 1, 12006 Castelló de la Plana, Castelló<br />12001 Castellón de la Plana</span>
               </li>
               <li>
                 <a

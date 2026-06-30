@@ -71,7 +71,7 @@ export default function Contacto() {
                   <div className="text-center">
                     <MapPin size={40} className="text-[#6B9080] mx-auto mb-2" />
                     <p className="text-[#2D3436] font-medium">Castellón de la Plana</p>
-                    <p className="text-[#7D8C8A] text-sm">Calle Mayor, 123</p>
+                    <p className="text-[#7D8C8A] text-sm">C/ de Manuel Bellido, 1, 12006 Castelló de la Plana, Castelló</p>
                   </div>
                 </div>
                 <div className="absolute inset-0 opacity-20">

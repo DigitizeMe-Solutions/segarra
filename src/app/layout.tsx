@@ -81,7 +81,7 @@ export default function RootLayout({
               telephone: "+34600123456",
               address: {
                 "@type": "PostalAddress",
-                streetAddress: "Calle Mayor, 123",
+                streetAddress: "C/ de Manuel Bellido, 1, 12006 Castelló de la Plana, Castelló",
                 addressLocality: "Castellón de la Plana",
                 addressRegion: "Comunidad Valenciana",
                 postalCode: "12001",
