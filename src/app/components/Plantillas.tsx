@@ -58,39 +58,7 @@ export default function Plantillas() {
           </p>
         </motion.div>
 
-        {/* 3D-like visual */}
-        <motion.div
-          initial={{ opacity: 0, scale: 0.9 }}
-          animate={isInView ? { opacity: 1, scale: 1 } : {}}
-          transition={{ duration: 0.7, delay: 0.2 }}
-          className="relative mb-16 mx-auto max-w-lg"
-        >
-          <div className="relative aspect-square rounded-3xl bg-gradient-to-br from-[#6B9080] to-[#A4C3B2] p-1 shadow-2xl shadow-[#6B9080]/20">
-            <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-[#A4C3B2] to-[#6B9080] opacity-50 blur-xl" />
-            <div className="relative h-full rounded-[22px] bg-[#FAF9F7] flex items-center justify-center overflow-hidden">
-              <div className="text-center">
-                <motion.div
-                  animate={{ y: [0, -10, 0], rotateY: [0, 5, 0] }}
-                  transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-                  className="mb-4"
-                >
-                  <Layers size={80} className="text-[#6B9080] mx-auto" strokeWidth={1.5} />
-                </motion.div>
-                <p className="text-[#7D8C8A] text-sm font-medium">Render 3D</p>
-                <p className="text-[#2D3436] font-bold text-lg">Plantilla ortopédica</p>
-              </div>
-              {/* Grid lines */}
-              <div className="absolute inset-0 opacity-10">
-                <div className="h-full w-full" style={{
-                  backgroundImage: `linear-gradient(to right, #6B9080 1px, transparent 1px), linear-gradient(to bottom, #6B9080 1px, transparent 1px)`,
-                  backgroundSize: '40px 40px'
-                }} />
-              </div>
-            </div>
-          </div>
-        </motion.div>
-
-        {/* Process steps */}
+        {/* Process steps - visual removed temporarily */}
         <div className="relative">
           {/* Connection line */}
           <div className="hidden lg:block absolute top-12 left-[10%] right-[10%] h-0.5 bg-gradient-to-r from-[#A4C3B2]/30 via-[#6B9080]/40 to-[#A4C3B2]/30" />
