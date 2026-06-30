@@ -32,7 +32,7 @@ export default function EstudioBiomecanico() {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section id="estudio" className="py-24 bg-slate-900 text-white overflow-hidden">
+    <section id="estudio" className="py-24 bg-[#2D3436] text-[#FAF9F7] overflow-hidden">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Left content */}
@@ -42,15 +42,15 @@ export default function EstudioBiomecanico() {
             animate={isInView ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 0.7 }}
           >
-            <span className="inline-block px-4 py-1.5 rounded-full bg-cyan-500/20 text-cyan-300 text-sm font-semibold mb-6">
+            <span className="inline-block px-4 py-1.5 rounded-full bg-[#6B9080]/20 text-[#A4C3B2] text-sm font-semibold mb-6">
               Tecnología avanzada
             </span>
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight mb-6">
               Estudio biomecánico
               <br />
-              <span className="text-cyan-400">de la pisada</span>
+              <span className="text-[#A4C3B2]">de la pisada</span>
             </h2>
-            <p className="text-lg text-slate-300 leading-relaxed mb-10">
+            <p className="text-lg text-[#7D8C8A] leading-relaxed mb-10">
               Analizamos tu pisada con precisión milimétrica para detectar
               desequilibrios, prevenir lesiones y diseñar el tratamiento más
               efectivo para ti.
@@ -63,14 +63,14 @@ export default function EstudioBiomecanico() {
                   initial={{ opacity: 0, y: 20 }}
                   animate={isInView ? { opacity: 1, y: 0 } : {}}
                   transition={{ duration: 0.5, delay: 0.3 + index * 0.1 }}
-                  className="group flex items-start gap-4 p-5 rounded-xl bg-white/5 hover:bg-white/10 transition-all duration-300"
+                  className="group flex items-start gap-4 p-5 rounded-xl bg-[#FAF9F7]/5 hover:bg-[#FAF9F7]/10 transition-all duration-300"
                 >
-                  <div className="w-10 h-10 rounded-lg bg-cyan-500/20 flex items-center justify-center shrink-0 group-hover:bg-cyan-500/30 transition-colors">
-                    <step.icon size={20} className="text-cyan-400" />
+                  <div className="w-10 h-10 rounded-lg bg-[#6B9080]/20 flex items-center justify-center shrink-0 group-hover:bg-[#6B9080]/30 transition-colors">
+                    <step.icon size={20} className="text-[#A4C3B2]" />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-white mb-1">{step.title}</h4>
-                    <p className="text-sm text-slate-400 leading-relaxed">
+                    <h4 className="font-semibold text-[#FAF9F7] mb-1">{step.title}</h4>
+                    <p className="text-sm text-[#7D8C8A] leading-relaxed">
                       {step.description}
                     </p>
                   </div>
@@ -94,13 +94,13 @@ export default function EstudioBiomecanico() {
                 className="absolute inset-0 flex items-center justify-center"
               >
                 <div className="relative">
-                  <Footprints size={200} className="text-cyan-500/20" strokeWidth={1} />
+                  <Footprints size={200} className="text-[#6B9080]/20" strokeWidth={1} />
                   <motion.div
                     animate={{ opacity: [0.3, 0.6, 0.3] }}
                     transition={{ duration: 2, repeat: Infinity }}
                     className="absolute inset-0 flex items-center justify-center"
                   >
-                    <Footprints size={200} className="text-cyan-400/30" strokeWidth={1} />
+                    <Footprints size={200} className="text-[#A4C3B2]/30" strokeWidth={1} />
                   </motion.div>
                 </div>
               </motion.div>
@@ -118,9 +118,9 @@ export default function EstudioBiomecanico() {
                   className="absolute inset-0"
                   style={{ padding: `${i * 30}px` }}
                 >
-                  <div className="w-full h-full rounded-full border border-cyan-500/10" />
+                  <div className="w-full h-full rounded-full border border-[#6B9080]/10" />
                   <div
-                    className="absolute w-2 h-2 rounded-full bg-cyan-400/60"
+                    className="absolute w-2 h-2 rounded-full bg-[#A4C3B2]/60"
                     style={{ top: 0, left: "50%", transform: "translateX(-50%)" }}
                   />
                 </motion.div>
@@ -129,8 +129,8 @@ export default function EstudioBiomecanico() {
               {/* Center label */}
               <div className="absolute inset-0 flex items-center justify-center">
                 <div className="text-center">
-                  <div className="text-5xl font-bold text-cyan-400 mb-1">98%</div>
-                  <div className="text-sm text-slate-400">de precisión</div>
+                  <div className="text-5xl font-bold text-[#A4C3B2] mb-1">98%</div>
+                  <div className="text-sm text-[#7D8C8A]">de precisión</div>
                 </div>
               </div>
             </div>

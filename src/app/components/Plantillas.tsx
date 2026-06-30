@@ -37,7 +37,7 @@ export default function Plantillas() {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section className="py-24 bg-slate-50">
+    <section className="py-24 bg-[#F5F1EC]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
           ref={ref}
@@ -46,13 +46,13 @@ export default function Plantillas() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <span className="inline-block px-4 py-1.5 rounded-full bg-cyan-50 text-cyan-700 text-sm font-semibold mb-4">
+          <span className="inline-block px-4 py-1.5 rounded-full bg-[#6B9080]/10 text-[#6B9080] text-sm font-semibold mb-4">
             A medida
           </span>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-slate-900 tracking-tight mb-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-[#2D3436] tracking-tight mb-4">
             Plantillas personalizadas
           </h2>
-          <p className="text-lg text-slate-500 max-w-2xl mx-auto">
+          <p className="text-lg text-[#7D8C8A] max-w-2xl mx-auto">
             Diseñadas a partir de un estudio biomecánico completo para ofrecerte
             el máximo confort y corrección
           </p>
@@ -65,24 +65,24 @@ export default function Plantillas() {
           transition={{ duration: 0.7, delay: 0.2 }}
           className="relative mb-16 mx-auto max-w-lg"
         >
-          <div className="relative aspect-square rounded-3xl bg-gradient-to-br from-cyan-500 to-blue-600 p-1 shadow-2xl shadow-cyan-500/20">
-            <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-cyan-400 to-blue-500 opacity-50 blur-xl" />
-            <div className="relative h-full rounded-[22px] bg-white flex items-center justify-center overflow-hidden">
+          <div className="relative aspect-square rounded-3xl bg-gradient-to-br from-[#6B9080] to-[#A4C3B2] p-1 shadow-2xl shadow-[#6B9080]/20">
+            <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-[#A4C3B2] to-[#6B9080] opacity-50 blur-xl" />
+            <div className="relative h-full rounded-[22px] bg-[#FAF9F7] flex items-center justify-center overflow-hidden">
               <div className="text-center">
                 <motion.div
                   animate={{ y: [0, -10, 0], rotateY: [0, 5, 0] }}
                   transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
                   className="mb-4"
                 >
-                  <Layers size={80} className="text-cyan-500 mx-auto" strokeWidth={1.5} />
+                  <Layers size={80} className="text-[#6B9080] mx-auto" strokeWidth={1.5} />
                 </motion.div>
-                <p className="text-slate-400 text-sm font-medium">Render 3D</p>
-                <p className="text-slate-800 font-bold text-lg">Plantilla ortopédica</p>
+                <p className="text-[#7D8C8A] text-sm font-medium">Render 3D</p>
+                <p className="text-[#2D3436] font-bold text-lg">Plantilla ortopédica</p>
               </div>
               {/* Grid lines */}
               <div className="absolute inset-0 opacity-10">
                 <div className="h-full w-full" style={{
-                  backgroundImage: `linear-gradient(to right, #0e7490 1px, transparent 1px), linear-gradient(to bottom, #0e7490 1px, transparent 1px)`,
+                  backgroundImage: `linear-gradient(to right, #6B9080 1px, transparent 1px), linear-gradient(to bottom, #6B9080 1px, transparent 1px)`,
                   backgroundSize: '40px 40px'
                 }} />
               </div>
@@ -93,7 +93,7 @@ export default function Plantillas() {
         {/* Process steps */}
         <div className="relative">
           {/* Connection line */}
-          <div className="hidden lg:block absolute top-12 left-[10%] right-[10%] h-0.5 bg-gradient-to-r from-cyan-200 via-cyan-400 to-cyan-200" />
+          <div className="hidden lg:block absolute top-12 left-[10%] right-[10%] h-0.5 bg-gradient-to-r from-[#A4C3B2]/30 via-[#6B9080]/40 to-[#A4C3B2]/30" />
 
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
             {processSteps.map((step, index) => (
@@ -104,11 +104,11 @@ export default function Plantillas() {
                 transition={{ duration: 0.5, delay: 0.3 + index * 0.1 }}
                 className="relative flex flex-col items-center text-center"
               >
-                <div className="relative z-10 w-12 h-12 rounded-full bg-cyan-500 flex items-center justify-center mb-4 shadow-lg shadow-cyan-500/30">
-                  <step.icon size={20} className="text-white" />
+                <div className="relative z-10 w-12 h-12 rounded-full bg-[#6B9080] flex items-center justify-center mb-4 shadow-lg shadow-[#6B9080]/30">
+                  <step.icon size={20} className="text-[#FAF9F7]" />
                 </div>
-                <h4 className="font-semibold text-slate-900 mb-1">{step.title}</h4>
-                <p className="text-sm text-slate-500">{step.description}</p>
+                <h4 className="font-semibold text-[#2D3436] mb-1">{step.title}</h4>
+                <p className="text-sm text-[#7D8C8A]">{step.description}</p>
               </motion.div>
             ))}
           </div>

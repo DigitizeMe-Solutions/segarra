@@ -68,7 +68,7 @@ export default function TrustSection() {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section className="py-20 bg-slate-50">
+    <section className="py-20 bg-[#F5F1EC]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
           ref={ref}
@@ -83,12 +83,12 @@ export default function TrustSection() {
               initial={{ opacity: 0, y: 30 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="group flex flex-col items-center text-center p-6 rounded-2xl bg-white shadow-sm shadow-slate-200/50 hover:shadow-md hover:shadow-slate-200/60 transition-all duration-300 hover:-translate-y-1"
+              className="group flex flex-col items-center text-center p-6 rounded-2xl bg-[#FAF9F7] shadow-sm shadow-[#E8E4E1]/50 hover:shadow-md hover:shadow-[#E8E4E1]/60 transition-all duration-300 hover:-translate-y-1"
             >
-              <div className="w-12 h-12 rounded-xl bg-cyan-50 flex items-center justify-center mb-4 group-hover:bg-cyan-100 transition-colors duration-300">
-                <item.icon size={24} className="text-cyan-600" />
+              <div className="w-12 h-12 rounded-xl bg-[#6B9080]/10 flex items-center justify-center mb-4 group-hover:bg-[#6B9080]/20 transition-colors duration-300">
+                <item.icon size={24} className="text-[#6B9080]" />
               </div>
-              <p className="text-sm font-medium text-slate-700 leading-snug">
+              <p className="text-sm font-medium text-[#2D3436] leading-snug">
                 {item.text}
               </p>
             </motion.div>
@@ -103,22 +103,22 @@ export default function TrustSection() {
           className="mt-16 grid grid-cols-1 sm:grid-cols-3 gap-8 text-center"
         >
           <div className="p-8">
-            <div className="text-4xl sm:text-5xl font-bold text-cyan-600">
+            <div className="text-4xl sm:text-5xl font-bold text-[#6B9080]">
               <AnimatedCounter target={2000} suffix="+" />
             </div>
-            <p className="mt-2 text-slate-500 font-medium">Pacientes atendidos</p>
+            <p className="mt-2 text-[#7D8C8A] font-medium">Pacientes atendidos</p>
           </div>
           <div className="p-8">
-            <div className="text-4xl sm:text-5xl font-bold text-cyan-600">
+            <div className="text-4xl sm:text-5xl font-bold text-[#6B9080]">
               <AnimatedCounter target={15} suffix="+" />
             </div>
-            <p className="mt-2 text-slate-500 font-medium">Años de experiencia</p>
+            <p className="mt-2 text-[#7D8C8A] font-medium">Años de experiencia</p>
           </div>
           <div className="p-8">
-            <div className="text-4xl sm:text-5xl font-bold text-cyan-600">
+            <div className="text-4xl sm:text-5xl font-bold text-[#6B9080]">
               <AnimatedCounter target={5} suffix=".0" />
             </div>
-            <p className="mt-2 text-slate-500 font-medium">Valoración en Google</p>
+            <p className="mt-2 text-[#7D8C8A] font-medium">Valoración en Google</p>
           </div>
         </motion.div>
       </div>

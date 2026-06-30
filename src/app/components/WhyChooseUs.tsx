@@ -36,7 +36,7 @@ export default function WhyChooseUs() {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section className="py-24 bg-white">
+    <section className="py-24 bg-[#FAF9F7]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
           ref={ref}
@@ -45,10 +45,10 @@ export default function WhyChooseUs() {
           transition={{ duration: 0.6 }}
           className="text-center mb-20"
         >
-          <span className="inline-block px-4 py-1.5 rounded-full bg-cyan-50 text-cyan-700 text-sm font-semibold mb-4">
+          <span className="inline-block px-4 py-1.5 rounded-full bg-[#6B9080]/10 text-[#6B9080] text-sm font-semibold mb-4">
             Diferencia
           </span>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-slate-900 tracking-tight">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-[#2D3436] tracking-tight">
             ¿Por qué elegirnos?
           </h2>
         </motion.div>
@@ -60,18 +60,18 @@ export default function WhyChooseUs() {
               initial={{ opacity: 0, y: 40 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.6, delay: 0.2 + index * 0.15 }}
-              className="group relative p-8 sm:p-10 rounded-3xl bg-slate-50 hover:bg-white border border-transparent hover:border-slate-100 hover:shadow-xl hover:shadow-slate-200/50 transition-all duration-500"
+              className="group relative p-8 sm:p-10 rounded-3xl bg-[#F5F1EC] hover:bg-[#FAF9F7] border border-transparent hover:border-[#E8E4E1] hover:shadow-xl hover:shadow-[#E8E4E1]/50 transition-all duration-500"
             >
-              <div className="w-14 h-14 rounded-2xl bg-cyan-100 flex items-center justify-center mb-6 group-hover:bg-cyan-500 transition-colors duration-500">
+              <div className="w-14 h-14 rounded-2xl bg-[#6B9080]/10 flex items-center justify-center mb-6 group-hover:bg-[#6B9080] transition-colors duration-500">
                 <reason.icon
                   size={28}
-                  className="text-cyan-600 group-hover:text-white transition-colors duration-500"
+                  className="text-[#6B9080] group-hover:text-[#FAF9F7] transition-colors duration-500"
                 />
               </div>
-              <h3 className="text-xl sm:text-2xl font-bold text-slate-900 mb-3">
+              <h3 className="text-xl sm:text-2xl font-bold text-[#2D3436] mb-3">
                 {reason.title}
               </h3>
-              <p className="text-slate-500 leading-relaxed text-base">
+              <p className="text-[#7D8C8A] leading-relaxed text-base">
                 {reason.description}
               </p>
             </motion.div>

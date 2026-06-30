@@ -31,7 +31,7 @@ export default function Navbar() {
         transition={{ duration: 0.6, ease: "easeOut" }}
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           scrolled
-            ? "bg-white/90 backdrop-blur-xl shadow-sm shadow-slate-200/50"
+            ? "bg-[#FAF9F7]/90 backdrop-blur-xl shadow-sm shadow-[#E8E4E1]/50"
             : "bg-transparent"
         }`}
       >
@@ -41,14 +41,14 @@ export default function Navbar() {
             <a href="#inicio" className="flex items-center gap-2">
               <span
                 className={`text-xl font-bold tracking-tight transition-colors ${
-                  scrolled ? "text-slate-900" : "text-white"
+                  scrolled ? "text-[#2D3436]" : "text-[#2D3436]"
                 }`}
               >
                 Segarra
               </span>
               <span
                 className={`text-sm font-medium transition-colors ${
-                  scrolled ? "text-cyan-600" : "text-cyan-300"
+                  scrolled ? "text-[#6B9080]" : "text-[#6B9080]"
                 }`}
               >
                 Podología
@@ -61,10 +61,10 @@ export default function Navbar() {
                 <a
                   key={link.href}
                   href={link.href}
-                  className={`px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 hover:bg-white/10 ${
+                  className={`px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 hover:bg-[#6B9080]/10 ${
                     scrolled
-                      ? "text-slate-600 hover:text-slate-900"
-                      : "text-white/80 hover:text-white"
+                      ? "text-[#7D8C8A] hover:text-[#2D3436]"
+                      : "text-[#7D8C8A] hover:text-[#2D3436]"
                   }`}
                 >
                   {link.label}
@@ -78,8 +78,8 @@ export default function Navbar() {
                 href="tel:+34600123456"
                 className={`flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-medium transition-all duration-200 ${
                   scrolled
-                    ? "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
-                    : "text-white/80 hover:text-white hover:bg-white/10"
+                    ? "text-[#7D8C8A] hover:text-[#2D3436] hover:bg-[#F0EBE3]"
+                    : "text-[#7D8C8A] hover:text-[#2D3436] hover:bg-[#F0EBE3]"
                 }`}
               >
                 <Phone size={16} />
@@ -87,7 +87,7 @@ export default function Navbar() {
               </a>
               <a
                 href="#contacto"
-                className="flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold bg-cyan-600 text-white hover:bg-cyan-700 transition-all duration-200 shadow-lg shadow-cyan-600/20"
+                className="flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold bg-[#6B9080] text-white hover:bg-[#5A7D6E] transition-all duration-200 shadow-lg shadow-[#6B9080]/20"
               >
                 <Calendar size={16} />
                 <span>Reservar cita</span>
@@ -98,7 +98,7 @@ export default function Navbar() {
             <button
               onClick={() => setMobileOpen(!mobileOpen)}
               className={`lg:hidden p-2 rounded-full transition-colors ${
-                scrolled ? "text-slate-900" : "text-white"
+                scrolled ? "text-[#2D3436]" : "text-[#2D3436]"
               }`}
               aria-label={mobileOpen ? "Cerrar menú" : "Abrir menú"}
             >
@@ -116,7 +116,7 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.2 }}
-            className="fixed inset-0 z-40 bg-white pt-24 px-6 lg:hidden"
+            className="fixed inset-0 z-40 bg-[#FAF9F7] pt-24 px-6 lg:hidden"
           >
             <nav className="flex flex-col gap-2">
               {navLinks.map((link) => (
@@ -124,7 +124,7 @@ export default function Navbar() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setMobileOpen(false)}
-                  className="px-4 py-3 rounded-xl text-lg font-medium text-slate-700 hover:bg-slate-50 transition-colors"
+                  className="px-4 py-3 rounded-xl text-lg font-medium text-[#2D3436] hover:bg-[#F0EBE3] transition-colors"
                 >
                   {link.label}
                 </a>
@@ -133,7 +133,7 @@ export default function Navbar() {
             <div className="mt-8 flex flex-col gap-3">
               <a
                 href="tel:+34600123456"
-                className="flex items-center justify-center gap-2 px-5 py-3 rounded-full text-base font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 transition-colors"
+                className="flex items-center justify-center gap-2 px-5 py-3 rounded-full text-base font-medium text-[#2D3436] bg-[#F0EBE3] hover:bg-[#E8E4E1] transition-colors"
               >
                 <Phone size={18} />
                 <span>Llamar ahora</span>
@@ -141,7 +141,7 @@ export default function Navbar() {
               <a
                 href="#contacto"
                 onClick={() => setMobileOpen(false)}
-                className="flex items-center justify-center gap-2 px-5 py-3 rounded-full text-base font-semibold bg-cyan-600 text-white hover:bg-cyan-700 transition-colors"
+                className="flex items-center justify-center gap-2 px-5 py-3 rounded-full text-base font-semibold bg-[#6B9080] text-white hover:bg-[#5A7D6E] transition-colors"
               >
                 <Calendar size={18} />
                 <span>Reservar cita</span>

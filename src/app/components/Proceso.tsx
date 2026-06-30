@@ -42,7 +42,7 @@ export default function Proceso() {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section id="proceso" className="py-24 bg-white">
+    <section id="proceso" className="py-24 bg-[#FAF9F7]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
           ref={ref}
@@ -51,20 +51,20 @@ export default function Proceso() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <span className="inline-block px-4 py-1.5 rounded-full bg-cyan-50 text-cyan-700 text-sm font-semibold mb-4">
+          <span className="inline-block px-4 py-1.5 rounded-full bg-[#6B9080]/10 text-[#6B9080] text-sm font-semibold mb-4">
             Cómo trabajamos
           </span>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-slate-900 tracking-tight">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-[#2D3436] tracking-tight">
             Nuestro proceso
           </h2>
         </motion.div>
 
         <div className="relative">
           {/* Vertical line for mobile */}
-          <div className="absolute left-8 top-0 bottom-0 w-0.5 bg-gradient-to-b from-cyan-200 via-cyan-400 to-cyan-200 md:hidden" />
+          <div className="absolute left-8 top-0 bottom-0 w-0.5 bg-gradient-to-b from-[#A4C3B2]/30 via-[#6B9080]/40 to-[#A4C3B2]/30 md:hidden" />
 
           {/* Horizontal line for desktop */}
-          <div className="hidden md:block absolute top-20 left-[10%] right-[10%] h-0.5 bg-gradient-to-r from-cyan-200 via-cyan-400 to-cyan-200" />
+          <div className="hidden md:block absolute top-20 left-[10%] right-[10%] h-0.5 bg-gradient-to-r from-[#A4C3B2]/30 via-[#6B9080]/40 to-[#A4C3B2]/30" />
 
           <div className="grid md:grid-cols-5 gap-8 md:gap-4">
             {steps.map((step, index) => (
@@ -76,19 +76,19 @@ export default function Proceso() {
                 className="relative flex md:flex-col items-start md:items-center gap-6 md:gap-0 md:text-center"
               >
                 {/* Number circle */}
-                <div className="relative z-10 shrink-0 w-16 h-16 rounded-full bg-cyan-500 flex items-center justify-center shadow-lg shadow-cyan-500/30 md:mb-8">
-                  <step.icon size={24} className="text-white" />
+                <div className="relative z-10 shrink-0 w-16 h-16 rounded-full bg-[#6B9080] flex items-center justify-center shadow-lg shadow-[#6B9080]/30 md:mb-8">
+                  <step.icon size={24} className="text-[#FAF9F7]" />
                 </div>
 
                 {/* Content */}
                 <div className="md:px-2">
-                  <span className="text-xs font-bold text-cyan-500 tracking-wider uppercase mb-1 block">
+                  <span className="text-xs font-bold text-[#6B9080] tracking-wider uppercase mb-1 block">
                     {step.number}
                   </span>
-                  <h3 className="text-lg font-bold text-slate-900 mb-2">
+                  <h3 className="text-lg font-bold text-[#2D3436] mb-2">
                     {step.title}
                   </h3>
-                  <p className="text-sm text-slate-500 leading-relaxed">
+                  <p className="text-sm text-[#7D8C8A] leading-relaxed">
                     {step.description}
                   </p>
                 </div>

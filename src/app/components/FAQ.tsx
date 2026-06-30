@@ -2,7 +2,7 @@
 
 import { motion, useInView, AnimatePresence } from "framer-motion";
 import { useRef, useState } from "react";
-import { ChevronDown, HelpCircle } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 
 const faqs = [
   {
@@ -49,24 +49,24 @@ function FAQItem({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-50px" }}
       transition={{ duration: 0.4, delay: index * 0.1 }}
-      className="border-b border-slate-100 last:border-0"
+      className="border-b border-[#E8E4E1] last:border-0"
     >
       <button
         onClick={onToggle}
         className="w-full flex items-center justify-between py-6 text-left group"
         aria-expanded={isOpen}
       >
-        <span className="text-base sm:text-lg font-semibold text-slate-900 pr-4 group-hover:text-cyan-700 transition-colors">
+        <span className="text-base sm:text-lg font-semibold text-[#2D3436] pr-4 group-hover:text-[#6B9080] transition-colors">
           {faq.question}
         </span>
         <motion.div
           animate={{ rotate: isOpen ? 180 : 0 }}
           transition={{ duration: 0.3 }}
-          className="shrink-0 w-8 h-8 rounded-full bg-slate-100 group-hover:bg-cyan-100 flex items-center justify-center transition-colors"
+          className="shrink-0 w-8 h-8 rounded-full bg-[#F0EBE3] group-hover:bg-[#6B9080]/10 flex items-center justify-center transition-colors"
         >
           <ChevronDown
             size={18}
-            className="text-slate-500 group-hover:text-cyan-600 transition-colors"
+            className="text-[#7D8C8A] group-hover:text-[#6B9080] transition-colors"
           />
         </motion.div>
       </button>
@@ -79,7 +79,7 @@ function FAQItem({
             transition={{ duration: 0.3 }}
             className="overflow-hidden"
           >
-            <p className="pb-6 text-slate-500 leading-relaxed">{faq.answer}</p>
+            <p className="pb-6 text-[#7D8C8A] leading-relaxed">{faq.answer}</p>
           </motion.div>
         )}
       </AnimatePresence>
@@ -93,7 +93,7 @@ export default function FAQ() {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section className="py-24 bg-slate-50">
+    <section className="py-24 bg-[#F5F1EC]">
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
         <motion.div
           ref={ref}
@@ -102,15 +102,15 @@ export default function FAQ() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <span className="inline-block px-4 py-1.5 rounded-full bg-cyan-50 text-cyan-700 text-sm font-semibold mb-4">
+          <span className="inline-block px-4 py-1.5 rounded-full bg-[#6B9080]/10 text-[#6B9080] text-sm font-semibold mb-4">
             FAQ
           </span>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-slate-900 tracking-tight">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-[#2D3436] tracking-tight">
             Preguntas frecuentes
           </h2>
         </motion.div>
 
-        <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm shadow-slate-200/50">
+        <div className="bg-[#FAF9F7] rounded-2xl p-6 sm:p-8 shadow-sm shadow-[#E8E4E1]/50">
           {faqs.map((faq, index) => (
             <FAQItem
               key={index}
