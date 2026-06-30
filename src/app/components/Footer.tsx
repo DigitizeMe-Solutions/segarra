@@ -100,7 +100,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="tel:+34600123456"
+                  href="tel:+34623512743"
                   className="flex items-center gap-2 text-sm text-[#7D8C8A] hover:text-[#A4C3B2] transition-colors"
                 >
                   <Phone size={16} className="shrink-0 text-[#A4C3B2]" />

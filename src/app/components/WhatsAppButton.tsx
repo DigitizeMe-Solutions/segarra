@@ -8,7 +8,7 @@ export default function WhatsAppButton() {
     <>
       {/* WhatsApp floating button */}
       <motion.a
-        href="https://wa.me/34600123456"
+        href="https://wa.me/34623512743"
         target="_blank"
         rel="noopener noreferrer"
         initial={{ scale: 0 }}

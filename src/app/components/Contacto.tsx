@@ -101,7 +101,7 @@ export default function Contacto() {
                   <div>
                     <h4 className="font-semibold text-[#2D3436] mb-1">Teléfono</h4>
                     <a href="tel:+34600123456" className="text-sm text-[#6B9080] hover:text-[#5A7D6E] font-medium">
-                      +34 600 123 456
+                      +34 623 51 27 43
                     </a>
                   </div>
                 </div>
@@ -125,7 +125,7 @@ export default function Contacto() {
                   <div>
                     <h4 className="font-semibold text-[#2D3436] mb-1">WhatsApp</h4>
                     <a href="https://wa.me/34600123456" className="text-sm text-[#6B9080] hover:text-[#5A7D6E] font-medium">
-                      +34 600 123 456
+                      +34 623 51 27 43
                     </a>
                   </div>
                 </div>
